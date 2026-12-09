@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="coral" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FF8A4D"/>
+      <stop offset="0.5" stop-color="#FF4D6D"/>
+      <stop offset="1" stop-color="#D6234F"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#2A3C63"/>
+      <stop offset="1" stop-color="#0B1322"/>
+    </linearGradient>
+    <linearGradient id="tealg" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#2FE3CB"/>
+      <stop offset="1" stop-color="#0E8C7C"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF6D8"/>
+      <stop offset="1" stop-color="#FFC24A"/>
+    </linearGradient>
+    <clipPath id="screen1"><rect x="198" y="112" width="120" height="288" rx="24"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#coral)"/>
+
+  <!-- 机身 -->
+  <rect x="176" y="88" width="164" height="336" rx="44" fill="none" stroke="#FFFFFF" stroke-width="22"/>
+
+  <!-- 触点涟漪 -->
+  <g clip-path="url(#screen1)" fill="none" stroke="#FFFFFF" stroke-linecap="round">
+    <circle cx="258" cy="226" r="42" stroke-width="13" stroke-opacity="0.30"/>
+    <circle cx="258" cy="226" r="70" stroke-width="13" stroke-opacity="0.55"/>
+  </g>
+  <circle cx="258" cy="226" r="22" fill="#FFFFFF"/>
+
+  <!-- 光标：从外部点向屏幕 -->
+  <path d="M286 250 L360 280 L330 292 L342 326 L316 336 L304 302 L280 312 Z" fill="#FFFFFF"/>
+</svg>
