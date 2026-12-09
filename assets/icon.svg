@@ -1,77 +1,110 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <title>龙虾安卓助手 Lobster Android Assistant</title>
-  <desc>Android device control skill icon: device frame with touch reticle and automation steps.</desc>
+  <desc>AI agent living inside an Android phone.</desc>
 
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1D1D31"/>
-      <stop offset="0.55" stop-color="#111120"/>
-      <stop offset="1" stop-color="#07070D"/>
+    <linearGradient id="bg" x1="0.05" y1="0" x2="0.95" y2="1">
+      <stop offset="0" stop-color="#FFE274"/>
+      <stop offset="0.34" stop-color="#FFA33D"/>
+      <stop offset="1" stop-color="#EE3F6E"/>
     </linearGradient>
-    <radialGradient id="glowWarm" cx="0.86" cy="0.74" r="0.62">
-      <stop offset="0" stop-color="#FF6B35" stop-opacity="0.26"/>
-      <stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowCool" cx="0.12" cy="0.10" r="0.62">
-      <stop offset="0" stop-color="#2EC4B6" stop-opacity="0.26"/>
-      <stop offset="1" stop-color="#2EC4B6" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="orange" x1="0.15" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#FFB271"/>
-      <stop offset="0.5" stop-color="#FF7A3D"/>
-      <stop offset="1" stop-color="#DE4A21"/>
-    </linearGradient>
-    <linearGradient id="screen" x1="0" y1="0" x2="0.7" y2="1">
-      <stop offset="0" stop-color="#1A1A2F"/>
-      <stop offset="1" stop-color="#07070D"/>
-    </linearGradient>
-    <linearGradient id="sheen" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    <radialGradient id="gloss" cx="0.14" cy="0.06" r="0.68">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.50"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#1F3059"/>
+      <stop offset="1" stop-color="#070D1C"/>
     </linearGradient>
-    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="16"/>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF86DA"/>
+      <stop offset="0.5" stop-color="#E8409B"/>
+      <stop offset="1" stop-color="#9E1B76"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8BFFF0"/>
+      <stop offset="1" stop-color="#19CDB4"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF6D8"/>
+      <stop offset="1" stop-color="#FFC24A"/>
+    </linearGradient>
+    <radialGradient id="vign" cx="0.5" cy="0.48" r="0.62">
+      <stop offset="0.5" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.42"/>
+    </radialGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#7A1F3C" flood-opacity="0.30"/>
     </filter>
-    <filter id="soft2" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="8"/>
+    <filter id="glowBig" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <filter id="glowS" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9"/>
     </filter>
   </defs>
 
-  <!-- 背景 -->
-  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
-  <rect width="512" height="512" rx="116" fill="url(#glowWarm)"/>
-  <rect width="512" height="512" rx="116" fill="url(#glowCool)"/>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#gloss)"/>
 
-  <!-- 细环：给画面一层纵深，不抢主体 -->
-  <circle cx="256" cy="252" r="204" fill="none" stroke="#38C9B8" stroke-opacity="0.16" stroke-width="2.5"/>
-  <path d="M 256 48 A 204 204 0 0 1 460 252" fill="none" stroke="#FF9A5B" stroke-opacity="0.28"
-        stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 手机 -->
+  <g transform="rotate(-6 256 256)" filter="url(#shadow)">
+    <rect x="162" y="64" width="188" height="384" rx="52" fill="#FFFFFF"/>
+    <rect x="178" y="80" width="156" height="352" rx="38" fill="url(#screen)"/>
 
-  <!-- 机身光晕 -->
-  <rect x="186" y="62" width="168" height="372" rx="52" fill="#FF6B35" opacity="0.20" filter="url(#soft)"/>
+    <!-- 机内电路走线 -->
+    <g stroke="#5BE0D0" stroke-opacity="0.38" stroke-width="4" fill="none" stroke-linecap="square">
+      <path d="M256 180 L256 118"/>
+      <path d="M256 330 L256 398"/>
+      <path d="M194 236 L182 236 L182 136"/>
+      <path d="M194 280 L182 280 L182 384"/>
+      <path d="M318 236 L332 236 L332 136"/>
+      <path d="M318 280 L332 280 L332 384"/>
+      <path d="M212 208 L204 200 L204 172"/>
+      <path d="M300 312 L308 320 L308 348"/>
+      <path d="M226 322 L214 334 L214 372"/>
+    </g>
+    <g fill="#5BE0D0" opacity="0.65">
+      <rect x="251" y="112" width="10" height="10" rx="2"/>
+      <rect x="251" y="392" width="10" height="10" rx="2"/>
+      <rect x="177" y="130" width="10" height="10" rx="2"/>
+      <rect x="177" y="378" width="10" height="10" rx="2"/>
+      <rect x="327" y="130" width="10" height="10" rx="2"/>
+      <rect x="327" y="378" width="10" height="10" rx="2"/>
+      <rect x="199" y="166" width="10" height="10" rx="2"/>
+      <rect x="303" y="344" width="10" height="10" rx="2"/>
+      <rect x="209" y="368" width="10" height="10" rx="2"/>
+    </g>
 
-  <!-- 机身 -->
-  <rect x="186" y="62" width="168" height="372" rx="52" fill="#0B0B14" stroke="url(#orange)" stroke-width="16"/>
+    <!-- 屏幕暗角 -->
+    <rect x="178" y="80" width="156" height="352" rx="38" fill="url(#vign)"/>
 
-  <!-- 屏幕 -->
-  <rect x="211" y="87" width="118" height="322" rx="34" fill="url(#screen)"/>
-  <rect x="211" y="87" width="118" height="322" rx="34" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+    <!-- AI 核心光晕 -->
+    <circle cx="256" cy="258" r="98" fill="#E8409B" opacity="0.38" filter="url(#glowBig)"/>
 
-  <!-- 触摸准星：由外到内依次加重 -->
-  <circle cx="270" cy="208" r="54" fill="none" stroke="#5BE0D0" stroke-opacity="0.20" stroke-width="4"/>
-  <circle cx="270" cy="208" r="32" fill="none" stroke="#5BE0D0" stroke-opacity="0.58" stroke-width="5"/>
-  <circle cx="270" cy="208" r="16" fill="none" stroke="#5BE0D0" stroke-opacity="0.95" stroke-width="4"/>
-  <circle cx="270" cy="208" r="7" fill="#5BE0D0"/>
-  <circle cx="270" cy="208" r="20" fill="#5BE0D0" opacity="0.26" filter="url(#soft2)"/>
+    <!-- AI 芯片 -->
+    <g transform="translate(256 258) rotate(30)">
+      <path d="M0 -76 L65.8 -38 L65.8 38 L0 76 L-65.8 38 L-65.8 -38 Z"
+            fill="url(#chip)" stroke="#FFA8E6" stroke-width="3" stroke-opacity="0.75"/>
+      <path d="M0 -50 L43.3 -25 L43.3 25 L0 50 L-43.3 25 L-43.3 -25 Z"
+            fill="#0C1735" stroke="#FF7BD5" stroke-width="3.5" stroke-opacity="0.7"/>
+    </g>
 
-  <!-- 脚本步骤 -->
-  <rect x="236" y="344" width="18" height="6" rx="3" fill="#FF8C42" opacity="0.95"/>
-  <rect x="260" y="344" width="18" height="6" rx="3" fill="#FF8C42" opacity="0.52"/>
-  <rect x="284" y="344" width="18" height="6" rx="3" fill="#FF8C42" opacity="0.24"/>
+    <!-- 芯内：安卓机器人（AI 本体） -->
+    <circle cx="256" cy="258" r="38" fill="#8BFFF0" opacity="0.26" filter="url(#glowS)"/>
+    <g fill="url(#teal)">
+      <path d="M226 262 A30 30 0 0 1 286 262 Z"/>
+      <line x1="236" y1="238" x2="227" y2="221" stroke="url(#teal)" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="276" y1="238" x2="285" y2="221" stroke="url(#teal)" stroke-width="5.5" stroke-linecap="round"/>
+    </g>
+    <circle cx="246" cy="252" r="4.5" fill="#0C1735"/>
+    <circle cx="266" cy="252" r="4.5" fill="#0C1735"/>
+  </g>
 
-  <!-- 听筒 -->
-  <rect x="252" y="74" width="36" height="6" rx="3" fill="#FFFFFF" opacity="0.14"/>
-
-  <!-- 屏幕左上斜向高光 -->
-  <path d="M211 133 L211 121 A34 34 0 0 1 245 87 L288 87 Z" fill="url(#sheen)"/>
+  <!-- AI 星光 -->
+  <g fill="url(#warm)">
+    <path d="M398 120 l5 15 15 5 -15 5 -5 15 -5-15 -15-5 15-5 Z"/>
+    <path d="M436 210 l3.5 10 10 3.5 -10 3.5 -3.5 10 -3.5-10 -10-3.5 10-3.5 Z" opacity="0.85"/>
+    <path d="M92 344 l4 12 12 4 -12 4 -4 12 -4-12 -12-4 12-4 Z" opacity="0.9"/>
+  </g>
 </svg>
