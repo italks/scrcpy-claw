@@ -8,7 +8,7 @@
       <stop offset="0" stop-color="#8BFAEC"/>
       <stop offset="1" stop-color="#16C1AA"/>
     </linearGradient>
-    <linearGradient id="agrad" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="agrad" gradientUnits="userSpaceOnUse" x1="214" y1="253" x2="312" y2="253">
       <stop offset="0" stop-color="#8BFAEC"/>
       <stop offset="1" stop-color="#22CDB6"/>
     </linearGradient>
@@ -26,10 +26,8 @@
   <path d="M88 372 L160 372" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
 
   <!-- ADB 控制箭头 -->
-  <g stroke="url(#agrad)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M212 253 L296 253"/>
-    <path d="M280 240 L302 253 L280 266"/>
-  </g>
+  <path d="M214 253 L284 253" stroke="url(#agrad)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M278 235 L306 253 L278 271 Z" fill="url(#agrad)"/>
 
   <!-- 手机 -->
   <rect x="322" y="104" width="140" height="304" rx="36" fill="none" stroke="#FFFFFF" stroke-width="20"/>
