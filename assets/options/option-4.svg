@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="navy" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#2A3C63"/>
+      <stop offset="1" stop-color="#0B1322"/>
+    </linearGradient>
+    <linearGradient id="sgrad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#8BFAEC"/>
+      <stop offset="1" stop-color="#16C1AA"/>
+    </linearGradient>
+    <linearGradient id="agrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8BFAEC"/>
+      <stop offset="1" stop-color="#22CDB6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#navy)"/>
+
+  <!-- 电脑：屏幕中是 Scrcpy 的 S -->
+  <rect x="36" y="178" width="176" height="150" rx="20" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+  <g transform="translate(90.85 203.7) scale(0.6707)">
+    <path d="M92 26 C 92 6 76 0 56 0 C 34 0 16 12 16 32 C 16 50 34 58 56 66 C 78 74 94 84 94 104 C 94 128 74 144 50 144 C 28 144 12 134 8 118"
+          fill="none" stroke="url(#sgrad)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M124 328 L124 362" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M88 372 L160 372" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- ADB 控制箭头 -->
+  <g stroke="url(#agrad)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M212 253 L296 253"/>
+    <path d="M280 240 L302 253 L280 266"/>
+  </g>
+
+  <!-- 手机 -->
+  <rect x="322" y="104" width="140" height="304" rx="36" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+  <rect x="346" y="212" width="92" height="18" rx="9" fill="#7BF6E6" opacity="0.85"/>
+  <rect x="346" y="246" width="58" height="12" rx="6" fill="#FFFFFF" opacity="0.40"/>
+  <rect x="346" y="272" width="70" height="12" rx="6" fill="#FFFFFF" opacity="0.22"/>
+</svg>
