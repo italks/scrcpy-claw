@@ -52,3 +52,6 @@ test_*.py
 # Package files
 *.zip
 *.tar.gz
+
+# WorkBuddy local project data
+.workbuddy/

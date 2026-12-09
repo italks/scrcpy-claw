@@ -1,11 +1,14 @@
 {
   "name": "scrcpy-claw",
-  "display_name": "龙虾安卓助手 / Lobster Android Assistant",
+  "display_name": "龙虾安卓助手",
+  "display_name_en": "Lobster Android Assistant",
   "version": "1.0.0",
   "description": {
     "zh": "一个强大的 Android 设备自动化控制技能，支持触摸控制、键盘输入、系统操作、AI辅助自动化和脚本录制回放。",
     "en": "A powerful Android device automation control skill with touch control, keyboard input, system operations, AI-assisted automation, and script recording & playback."
   },
+  "description_zh": "一个强大的 Android 设备自动化控制技能，支持触摸控制、键盘输入、系统操作、AI辅助自动化和脚本录制回放。",
+  "description_en": "A powerful Android device automation control skill with touch control, keyboard input, system operations, AI-assisted automation, and script recording & playback.",
   "author": "Lobster Team",
   "license": "MIT",
   "keywords": [

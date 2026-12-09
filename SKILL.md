@@ -1,12 +1,12 @@
 ---
 name: scrcpy-claw
-description: >
-  Lobster Android Assistant (龙虾安卓助手) - A comprehensive Android device control skill.
-  Provides touch control, keyboard input, system operations, screen analysis,
-  AI-assisted automation, and script recording/playback through ADB and scrcpy integration.
-  Use this skill when the user wants to control Android devices, automate testing,
-  perform remote control, or build automation workflows.
-  当用户想要控制安卓设备、自动化测试、远程操作或构建自动化流程时，使用此技能。
+version: 1.0.0
+display_name: 龙虾安卓助手
+display_name_en: Lobster Android Assistant
+description: 通过 ADB 与 scrcpy 集成控制安卓设备的综合技能，支持触摸与手势、键盘输入、系统操作、屏幕分析、AI 辅助自动化和脚本录制回放。当用户想要控制安卓设备、自动化测试、远程操作或构建自动化流程时使用。
+description_zh: 通过 ADB 与 scrcpy 集成实现安卓设备全面控制：点击/滑动/多点触控、中文文本输入与按键事件、应用启动与切换、截图录屏与剪贴板、屏幕元素分析与 AI 辅助决策、脚本录制与变速回放。当用户想要控制安卓设备、自动化测试、远程操作或构建自动化流程时使用。
+description_en: A comprehensive Android device control skill integrating ADB and scrcpy — tap/swipe/multi-touch gestures, keyboard and Chinese text input, app launch and switching, screenshots and screen recording, clipboard, on-screen UI analysis with AI-assisted decision making, and script recording with variable-speed playback. Use when the user wants to control Android devices, automate testing, perform remote control, or build automation workflows.
+category: automation
 ---
 
 # 龙虾安卓助手 / Lobster Android Assistant
