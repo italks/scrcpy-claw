@@ -39,7 +39,7 @@
     "macos",
     "linux"
   ],
-  "icon": "assets/icon.svg",
+  "icon": "assets/icon.png",
   "readme": "README.md",
   "entry_point": "SKILL.md",
   "scripts": [
